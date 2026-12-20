@@ -1,3 +1,4 @@
+require("dotenv").config({ path: "key.env" });
 const express = require("express");
 const PORT = 8001;
 const app = express();
