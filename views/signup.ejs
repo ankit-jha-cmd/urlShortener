@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SignUp</title>
+</head>
+<body>
+  <h1>Sign Up</h1>
+  <div>
+    <form method = "POST" action="/user">
+      <div>
+        <label>Name</label>
+        <input type="text" required name="name" placeholder="enter your name"/>
+      </div>
+
+      <div>
+        <label> Email</label>
+        <input type="text" required name="email" placeholder="Enter your email"/>
+      </div>
+
+      <div>
+        <label> Password</label>
+        <input type="password" required name="password" placeholder="Create your password"/>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
